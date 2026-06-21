@@ -1,0 +1,14 @@
+D:\projetos\DesafioHotel\DesafioHotel\bin\Debug\net9.0\DesafioHotel.exe
+D:\projetos\DesafioHotel\DesafioHotel\bin\Debug\net9.0\DesafioHotel.deps.json
+D:\projetos\DesafioHotel\DesafioHotel\bin\Debug\net9.0\DesafioHotel.runtimeconfig.json
+D:\projetos\DesafioHotel\DesafioHotel\bin\Debug\net9.0\DesafioHotel.dll
+D:\projetos\DesafioHotel\DesafioHotel\bin\Debug\net9.0\DesafioHotel.pdb
+D:\projetos\DesafioHotel\DesafioHotel\obj\Debug\net9.0\DesafioHotel.GeneratedMSBuildEditorConfig.editorconfig
+D:\projetos\DesafioHotel\DesafioHotel\obj\Debug\net9.0\DesafioHotel.AssemblyInfoInputs.cache
+D:\projetos\DesafioHotel\DesafioHotel\obj\Debug\net9.0\DesafioHotel.AssemblyInfo.cs
+D:\projetos\DesafioHotel\DesafioHotel\obj\Debug\net9.0\DesafioHotel.csproj.CoreCompileInputs.cache
+D:\projetos\DesafioHotel\DesafioHotel\obj\Debug\net9.0\DesafioHotel.dll
+D:\projetos\DesafioHotel\DesafioHotel\obj\Debug\net9.0\refint\DesafioHotel.dll
+D:\projetos\DesafioHotel\DesafioHotel\obj\Debug\net9.0\DesafioHotel.pdb
+D:\projetos\DesafioHotel\DesafioHotel\obj\Debug\net9.0\DesafioHotel.genruntimeconfig.cache
+D:\projetos\DesafioHotel\DesafioHotel\obj\Debug\net9.0\ref\DesafioHotel.dll
